@@ -1,0 +1,5 @@
+{
+  "name": "สร้างศูนย์รักษา BNH",
+  "description": "A tool to generate CSS Grid layouts and HTML tables with import/export capabilities.",
+  "requestFramePermissions": []
+}
